@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Picture</title>
+  <style>
+    body { margin: 0; background: #001e4d; }
+
+    /* full width, natural height, so the page scrolls */
+    .long-pic { display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto; }
+
+    .hidden-button {
+      position: absolute;
+      top: 50px;
+      left: 0;
+      width: 100%;
+      height: 25vh;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      -webkit-tap-highlight-color: transparent;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- change this to your picture's file name -->
+  <img class="long-pic" src="photos/viber_image_2026-12-31_15-51-36-713.jpg" alt="Describe your picture here">
+
+  <button type="button" class="hidden-button" aria-label="Hidden button" onclick="location.href='index.html'"></button>
+</body>
+</html>
